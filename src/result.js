@@ -66,17 +66,14 @@ export default function ResultRender(img, name, fname, email){
                 const name = document.getElementById("name");
                 const email = document.getElementById("email");
     
-                // Плавное появление карточки
                 setTimeout(() => {
                   card.classList.add("fade-in");
                 }, 300);
     
-                // Плавное появление фото
                 setTimeout(() => {
                   profilePic.classList.add("fade-in");
                 }, 800);
     
-                // Плавное появление текста
                 setTimeout(() => {
                   name.classList.add("fade-in");
                   email.classList.add("fade-in");
