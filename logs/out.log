@@ -1,0 +1,131 @@
+[INFO] 2025-02-18T22:41:34.364Z Server started on port 3000
+[INFO] 2025-02-18T22:42:24.871Z Server started on port 3000
+[INFO] 2025-02-18T22:43:09.973Z Server started on port 3000
+[INFO] 2025-02-18T22:46:11.373Z Server started on port 3000
+[INFO] 2025-02-18T22:47:44.098Z Server started on port 3000
+[INFO] 2025-02-18T22:49:38.991Z Server started on port 3000
+[INFO] 2025-02-18T22:49:56.582Z 🌍 Вхід через браузер для youtobe112w
+[ERROR] 2025-02-18T22:49:56.590Z Error getting profile photo: browserType.launch: Executable doesn't exist at C:\Users\Yaroslav\AppData\Local\ms-playwright\firefox-1471\firefox\firefox.exe
+╔═════════════════════════════════════════════════════════════════════════╗
+║ Looks like Playwright Test or Playwright was just installed or updated. ║
+║ Please run the following command to download new browsers:              ║
+║                                                                         ║
+║     npx playwright install                                              ║
+║                                                                         ║
+║ <3 Playwright Team                                                      ║
+╚═════════════════════════════════════════════════════════════════════════╝
+[INFO] 2025-02-18T22:52:26.425Z Server started on port 3000
+[INFO] 2025-02-18T22:52:47.447Z 🌍 Вхід через браузер для youtobe112w
+[ERROR] 2025-02-18T22:53:19.329Z Error getting profile photo: page.fill: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('input[name=\'email\']')[22m
+
+[INFO] 2025-02-18T22:56:22.820Z Server started on port 3000
+[INFO] 2025-02-18T22:56:53.385Z Server started on port 3000
+[INFO] 2025-02-18T22:57:11.180Z 🌍 Вхід через браузер для youtobe112w
+[ERROR] 2025-02-18T22:57:12.176Z Error getting profile photo: platform.tolowerCase is not a function
+[INFO] 2025-02-18T22:57:24.132Z Server started on port 3000
+[INFO] 2025-02-18T22:57:49.879Z 🌍 Вхід через браузер для youtobe112w
+[ERROR] 2025-02-18T22:58:21.555Z Error getting profile photo: page.fill: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('input[name=\'email\']')[22m
+
+[INFO] 2025-02-18T23:01:58.466Z Server started on port 3000
+[INFO] 2025-02-18T23:02:13.479Z 🌍 Вхід через браузер для youtobe112w
+[ERROR] 2025-02-18T23:02:45.149Z Error getting profile photo: page.type: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('input[name=\'email\']')[22m
+
+[INFO] 2025-02-18T23:03:51.866Z Server started on port 3000
+[INFO] 2025-02-18T23:04:03.010Z 🌍 Вхід через браузер для facebook
+[INFO] 2025-02-18T23:04:14.800Z 🔍 Знайдена CAPTCHA, відправлення на розпізнавання...
+[ERROR] 2025-02-18T23:04:14.801Z ❌ CAPTCHA API-ключ не заданий!
+[ERROR] 2025-02-18T23:04:14.801Z ❌ Не вдалося розв'язати CAPTCHA
+[INFO] 2025-02-18T23:09:15.189Z Server started on port 3000
+[INFO] 2025-02-18T23:09:28.536Z 🌍 Вхід через браузер для facebook
+[INFO] 2025-02-18T23:09:39.781Z 🔍 Знайдена CAPTCHA, відправлення на розпізнавання...
+[INFO] 2025-02-18T23:09:39.781Z 🔍 Відправлення CAPTCHA на розпізнавання...
+[ERROR] 2025-02-18T23:10:40.967Z ❌ CAPTCHA не була розв'язана
+[ERROR] 2025-02-18T23:10:40.967Z ❌ Не вдалося розв'язати CAPTCHA
+[INFO] 2025-02-18T23:12:25.124Z Server started on port 3000
+[INFO] 2025-02-18T23:12:44.877Z 🌍 Вхід через браузер для facebook
+[INFO] 2025-02-18T23:12:56.935Z 🔍 Знайдена CAPTCHA, відправлення на розпізнавання...
+[INFO] 2025-02-18T23:12:56.936Z 🔍 Відправлення CAPTCHA на розпізнавання...
+[ERROR] 2025-02-18T23:12:57.857Z ❌ Не вдалося отримати task ID для CAPTCHA
+[ERROR] 2025-02-18T23:12:57.857Z ❌ Не вдалося розв'язати CAPTCHA
+[INFO] 2025-02-18T23:15:07.853Z Server started on port 3000
+[INFO] 2025-02-18T23:15:23.799Z 🌍 Вхід через браузер для facebook
+[INFO] 2025-02-18T23:15:35.385Z 🔍 Знайдена CAPTCHA, відправлення на розпізнавання...
+[INFO] 2025-02-18T23:15:35.386Z 🔍 Відправлення CAPTCHA на розпізнавання...
+[INFO] 2025-02-18T23:15:36.268Z [object Object]
+[ERROR] 2025-02-18T23:15:36.269Z ❌ Не вдалося отримати task ID для CAPTCHA
+[ERROR] 2025-02-18T23:15:36.269Z ❌ Не вдалося розв'язати CAPTCHA
+[INFO] 2025-02-18T23:21:05.453Z Server started on port 3000
+[INFO] 2025-02-18T23:21:21.834Z 🌍 Вхід через браузер для facebook
+[INFO] 2025-02-18T23:21:33.557Z 🔍 Знайдена CAPTCHA, відправлення на розпізнавання...
+[INFO] 2025-02-18T23:21:33.558Z 🔍 Відправлення CAPTCHA на розпізнавання...
+[INFO] 2025-02-18T23:21:33.761Z [object Object]
+[ERROR] 2025-02-18T23:22:34.651Z ❌ CAPTCHA не була розв'язана
+[ERROR] 2025-02-18T23:22:34.652Z ❌ Не вдалося розв'язати CAPTCHA
+[INFO] 2025-02-18T23:28:56.654Z Server started on port 3000
+[INFO] 2025-02-18T23:29:11.611Z 🌍 Вхід через браузер для facebook
+[INFO] 2025-02-18T23:29:24.424Z 🔍 Знайдена CAPTCHA, відправлення на розпізнавання...
+[ERROR] 2025-02-18T23:29:24.725Z Error getting profile photo: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+[INFO] 2025-02-18T23:31:01.261Z Server started on port 3000
+[INFO] 2025-02-18T23:31:28.136Z 🌍 Вхід через браузер для facebook
+[INFO] 2025-02-18T23:31:39.768Z 🔍 Знайдена CAPTCHA, відправлення на розпізнавання...
+[ERROR] 2025-02-18T23:31:40.049Z Error getting profile photo: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+[INFO] 2025-02-18T23:32:09.161Z Server started on port 3000
+[INFO] 2025-02-18T23:32:22.503Z 🌍 Вхід через браузер для facebook
+[INFO] 2025-02-18T23:32:33.734Z 🔍 Знайдена CAPTCHA, відправлення на розпізнавання...
+[ERROR] 2025-02-18T23:32:34.028Z ❌ Не вдалося розв'язати CAPTCHA
+[INFO] 2025-02-19T18:49:40.220Z Server started on port 3000
+[INFO] 2025-02-19T19:03:33.260Z Server started on port 3000
+[INFO] 2025-02-19T19:32:00.630Z Server started on port 3000
+[INFO] 2025-02-19T19:35:07.669Z Server started on port 3000
+[INFO] 2025-02-19T20:11:14.741Z Server started on port 3000
+[INFO] 2025-02-19T20:39:02.005Z Server started on port 3000
+[INFO] 2025-02-19T20:39:59.160Z Server started on port 3000
+[INFO] 2025-02-19T20:51:33.530Z Server started on port 3000
+[INFO] 2025-02-19T20:51:59.860Z Server started on port 3000
+[INFO] 2025-02-19T20:53:08.060Z Server started on port 3000
+[INFO] 2025-02-19T20:56:50.905Z Server started on port 3000
+[INFO] 2025-02-19T20:57:34.286Z Server started on port 3000
+[INFO] 2025-02-19T20:58:53.747Z Server started on port 3000
+[INFO] 2025-02-19T21:04:34.796Z Server started on port 3000
+[INFO] 2025-02-19T21:05:12.288Z Server started on port 3000
+[INFO] 2025-02-19T21:05:48.986Z Server started on port 3000
+[INFO] 2025-02-19T21:08:39.285Z Server started on port 3000
+[INFO] 2025-02-19T21:09:42.586Z Server started on port 3000
+[INFO] 2025-02-19T21:09:56.929Z Server started on port 3000
+[INFO] 2025-02-19T21:12:20.844Z Server started on port 3000
+[INFO] 2025-02-19T21:13:23.504Z Server started on port 3000
+[INFO] 2025-02-19T21:13:42.826Z Server started on port 3000
+[INFO] 2025-02-19T21:15:19.613Z Server started on port 3000
+[INFO] 2025-02-19T21:17:00.284Z Server started on port 3000
+[INFO] 2025-02-19T21:19:58.002Z Server started on port 3000
+[INFO] 2025-02-19T21:21:25.630Z Server started on port 3000
+[INFO] 2025-02-19T21:22:40.390Z Server started on port 3000
+[INFO] 2025-02-19T21:23:03.530Z Server started on port 3000
+[INFO] 2025-02-19T21:24:38.378Z Server started on port 3000
+[INFO] 2025-02-19T21:26:08.475Z Server started on port 3000
+[INFO] 2025-02-19T21:26:37.077Z Server started on port 3000
+[INFO] 2025-02-19T21:26:48.334Z Server started on port 3000
+[INFO] 2025-02-19T21:27:39.673Z Server started on port 3000
+[INFO] 2025-02-19T21:28:53.751Z Server started on port 3000
+[INFO] 2025-02-19T21:29:07.558Z Server started on port 3000
+[INFO] 2025-02-19T21:30:43.519Z Server started on port 3000
+[INFO] 2025-02-19T21:30:54.006Z Server started on port 3000
+[INFO] 2025-02-19T21:35:14.160Z Server started on port 3000
+[INFO] 2025-02-19T21:36:02.788Z Server started on port 3000
+[INFO] 2025-02-19T21:36:23.065Z Server started on port 3000
+[INFO] 2025-02-19T21:36:58.913Z Server started on port 3000
+[INFO] 2025-02-19T21:37:41.738Z Server started on port 3000
+[INFO] 2025-02-19T21:51:06.321Z Server started on port 3000[INFO] 2025-02-19T22:10:30.840Z Server started on port 3000
+[INFO] 2025-02-19T22:10:36.504Z Button LinkedIn clicked
+[INFO] 2025-02-19T22:10:36.506Z User link generated and user redirected
+[INFO] 2025-02-19T22:10:58.746Z Successfully obtained access token
+[INFO] 2025-02-19T22:10:59.305Z User profile photo url: https://media.licdn.com/dms/image/v2/D4E03AQFvQrRJCD2d6g/profile-displayphoto-shrink_200_200/B4EZUf5PmxH0AY-/0/1739996855177?e=1745452800&v=beta&t=Kd-8oAYreurcuGGFj8CSPDhSUz2m83iInm4W7N2F2J8
+[INFO] 2025-02-19T22:10:59.305Z User name: Wise Encourage
+[INFO] 2025-02-19T22:10:59.305Z All information getted
+[INFO] 2025-02-19T22:10:59.307Z User redirected to result page
